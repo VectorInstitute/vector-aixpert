@@ -96,7 +96,7 @@ Position paper arguing that artifact-based deepfake detectors miss interactive d
 
 ### Deepfakes in the Foundation-Model Era: A Survey of Forensics, Generation and Distribution Across Social Media Lifecycle
 
-**Paper** (Preprint) · <a href="https://www.preprints.org/manuscript/202608.1870" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Preprint-B31B1B?style=flat-square" alt="Preprint"></a> **Code** · <a href="https://github.com/VectorInstitute/deepfakes-survey-2026" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a> **Project** · <a href="https://vectorinstitute.github.io/deepfakes-survey-2026/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Project_page-0F7DC2?style=flat-square" alt="Project"></a>
+**Paper** (SSRN) · <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7761419" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Preprint-B31B1B?style=flat-square" alt="Preprint"></a> **Code** · <a href="https://github.com/VectorInstitute/deepfakes-survey-2026" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a> **Project** · <a href="https://vectorinstitute.github.io/deepfakes-survey-2026/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Project_page-0F7DC2?style=flat-square" alt="Project"></a>
 
 **Authors:** Shaina Raza, Jessee Ho, Ahmed Y. Radwan, Mohamed Hafez.
 
