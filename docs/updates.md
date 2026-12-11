@@ -31,6 +31,8 @@ Papers, releases, talks, and news in reverse chronological order. Each entry is 
   </a>
 </div>
 
+- **Nov 2026** Release · :material-database: **Mozaic**. Audio-video deepfake benchmark that labels the face and the voice separately and asks which part is fake, what kind, whose identity, and why. Zero-shot models catch fake video far more often than fake audio. [Preprint](https://arxiv.org/pdf/2611.31301) . [Project page](https://vectorinstitute.github.io/mozaic/) · [Code](https://github.com/VectorInstitute/mozaic) · [Dataset](https://huggingface.co/datasets/vector-institute/Mozaic).
+- 
 - **Nov 2026** · Release · :material-rocket-launch: **MARS**. Video forgery detector for facial manipulation and fully generated video that reports the frames and regions it used. [Project page](https://vectorinstitute.github.io/mars/) · [Preprint](https://arxiv.org/abs/2611.12508) · [Code](https://github.com/VectorInstitute/mars).
 
 - **5–6 Nov 2026** · Talk · :material-presentation: **MLOps North 2026**. Shaina Raza spoke on responsible AI beyond accuracy: fairness, safety, and sustainability, from agent trajectories to safety, reliability, and governance (Toronto). [Summit](https://www.torontomachinelearning.com/) · [Presenter page](https://www.torontomachinelearning.com/presenter/shaina-raza/).
@@ -166,8 +168,6 @@ Papers, releases, talks, and news in reverse chronological order. Each entry is 
 - Preprint · :material-book-open-variant: **Transparency in Agentic AI**. Survey: [_A Survey of Interpretability, Explainability, and Governance_](https://doi.org/10.31224/6451). [Project page](https://vectorinstitute.github.io/Agentic-Transparency/).
 
 - Preprint · :material-file-document-edit-outline: [_Responsible Agentic Reasoning and AI Agents: A Critical Survey_](https://www.techrxiv.org/users/574774/articles/1329333-responsible-agentic-reasoning-and-ai-agents-a-critical-survey?mode=edit) (TechRxiv).
-
-- Release · :material-database: **Mozaic**. Audio-video deepfake benchmark that labels the face and the voice separately and asks which part is fake, what kind, whose identity, and why. Zero-shot models catch fake video far more often than fake audio. Paper coming. [Project page](https://vectorinstitute.github.io/mozaic/) · [Code](https://github.com/VectorInstitute/mozaic) · [Dataset](https://huggingface.co/datasets/vector-institute/Mozaic).
 
 - Release · :material-play-circle: **SONIC-O1 release**. Dataset on [Hugging Face](https://huggingface.co/datasets/vector-institute/sonic-o1) (231 videos, ~60h, 4,958 QAs, 13 domains, demographic metadata), [code and evaluation pipeline](https://github.com/VectorInstitute/sonic-o1) (summarization, MCQ, temporal localization), and a [leaderboard](https://huggingface.co/spaces/vector-institute/sonic-o1-leaderboard) for model comparisons and fairness analysis.
 
