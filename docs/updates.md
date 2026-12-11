@@ -87,7 +87,7 @@ Papers, releases, talks, and news in reverse chronological order. Each entry is 
 
 - **Aug 2026** · Press · :material-microphone: **The AmberMac Show (Ep. 076)**. Kathryn Hume, VP of AI Engineering at Vector Institute, discusses [AI bias](https://ambermac.com/the-ambermac-show-ep076-rogue-ai-tiktok-doctors-angry-elon/) and how AI is reshaping high-stakes decisions like hiring and mortgage approvals, and what's needed to reduce bias and discrimination.
 
-- **Aug 2026** · Preprint · :material-file-document: **Deepfakes in the Foundation-Model Era**. Survey of forensics, generation, and platform distribution. Detectors built for older deepfakes often miss newer ones circulating online. [Project page](https://vectorinstitute.github.io/deepfakes-survey-2026/) · [Preprint](https://www.preprints.org/manuscript/202608.1870) · [Code](https://github.com/VectorInstitute/deepfakes-survey-2026).
+- **Aug 2026** · Preprint · :material-file-document: **Deepfakes in the Foundation-Model Era**. Survey of forensics, generation, and platform distribution. Detectors built for older deepfakes often miss newer ones circulating online. [Project page](https://vectorinstitute.github.io/deepfakes-survey-2026/) · [Preprint (SSRN)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7761419) · [Code](https://github.com/VectorInstitute/deepfakes-survey-2026).
 
 - **22 Jul 2026** · Press · :material-post: **MoE blog**. [_Mixture of Experts: From Sparse Routing to Multimodal Deployment_](https://vectorinstitute.ai/mixture-of-experts-from-sparse-routing-to-multimodal-deployment/).
 
