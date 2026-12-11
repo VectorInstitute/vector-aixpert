@@ -31,8 +31,8 @@ Papers, releases, talks, and news in reverse chronological order. Each entry is 
   </a>
 </div>
 
-- **Nov 2026** Release · :material-database: **Mozaic**. Audio-video deepfake benchmark that labels the face and the voice separately and asks which part is fake, what kind, whose identity, and why. Zero-shot models catch fake video far more often than fake audio. [Preprint](https://arxiv.org/pdf/2611.31301) . [Project page](https://vectorinstitute.github.io/mozaic/) · [Code](https://github.com/VectorInstitute/mozaic) · [Dataset](https://huggingface.co/datasets/vector-institute/Mozaic).
-- 
+- **Nov 2026** · Release · :material-database: **Mozaic**. Audio-video deepfake benchmark that labels faces and voices separately to identify what was manipulated, how, whose identity was targeted, and why. [Project page](https://vectorinstitute.github.io/mozaic/) · [Preprint](https://arxiv.org/abs/2611.31301) · [Code](https://github.com/VectorInstitute/mozaic) · [Dataset](https://huggingface.co/datasets/vector-institute/Mozaic).
+  
 - **Nov 2026** · Release · :material-rocket-launch: **MARS**. Video forgery detector for facial manipulation and fully generated video that reports the frames and regions it used. [Project page](https://vectorinstitute.github.io/mars/) · [Preprint](https://arxiv.org/abs/2611.12508) · [Code](https://github.com/VectorInstitute/mars).
 
 - **5–6 Nov 2026** · Talk · :material-presentation: **MLOps North 2026**. Shaina Raza spoke on responsible AI beyond accuracy: fairness, safety, and sustainability, from agent trajectories to safety, reliability, and governance (Toronto). [Summit](https://www.torontomachinelearning.com/) · [Presenter page](https://www.torontomachinelearning.com/presenter/shaina-raza/).
